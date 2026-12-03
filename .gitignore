@@ -1,0 +1,24 @@
+# Python
+*.pyc
+__pycache__/
+venv/
+*.env
+
+# IDEs and editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Dependency directories
+env/
+lib/
+bin/
+include/
+
+# Environments
+.env
+.conda/
+
+# decompressed output
+FAQ.txt
